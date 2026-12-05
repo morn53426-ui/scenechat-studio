@@ -1,0 +1,68 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 800" role="img" aria-label="Quai de métro la nuit, reflets néon">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#08101a"/>
+      <stop offset=".5" stop-color="#0d1a26"/>
+      <stop offset="1" stop-color="#04070b"/>
+    </linearGradient>
+    <linearGradient id="wall" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#12232f"/>
+      <stop offset="1" stop-color="#0a121a"/>
+    </linearGradient>
+    <linearGradient id="glow" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#5eead4" stop-opacity="0"/>
+      <stop offset=".5" stop-color="#5eead4" stop-opacity=".9"/>
+      <stop offset="1" stop-color="#5eead4" stop-opacity="0"/>
+    </linearGradient>
+    <radialGradient id="lamp" cx=".5" cy=".5" r=".5">
+      <stop offset="0" stop-color="#c9fff4" stop-opacity=".9"/>
+      <stop offset=".4" stop-color="#5eead4" stop-opacity=".3"/>
+      <stop offset="1" stop-color="#5eead4" stop-opacity="0"/>
+    </radialGradient>
+    <filter id="blur"><feGaussianBlur stdDeviation="22"/></filter>
+    <filter id="grain">
+      <feTurbulence type="fractalNoise" baseFrequency=".85" numOctaves="2" stitchTiles="stitch"/>
+      <feColorMatrix type="saturate" values="0"/>
+      <feComponentTransfer><feFuncA type="linear" slope=".07"/></feComponentTransfer>
+    </filter>
+  </defs>
+  <rect width="1200" height="800" fill="url(#bg)"/>
+  <!-- perspective platform -->
+  <path d="M0 800 430 430 760 430 1200 800Z" fill="#0c141c"/>
+  <path d="M430 430 760 430 1200 800 470 800Z" fill="#101b24" opacity=".75"/>
+  <g stroke="#f4f1ea" stroke-opacity=".35" stroke-width="3">
+    <path d="M510 800 630 452M700 800 690 452M900 800 730 452"/>
+  </g>
+  <path d="M0 800 650 470" stroke="#f0b26a" stroke-opacity=".25" stroke-width="4"/>
+  <path d="M0 770 640 440" stroke="#e9f6ff" stroke-opacity=".12" stroke-width="2"/>
+  <!-- far opening -->
+  <path d="M460 150h300v300H460Z" fill="#03060a"/>
+  <path d="M470 160h280v280H470Z" fill="#0f2830" opacity=".7"/>
+  <ellipse cx="610" cy="300" rx="260" ry="200" fill="url(#lamp)" opacity=".55"/>
+  <!-- left wall -->
+  <path d="M0 0h470v470L0 800Z" fill="url(#wall)"/>
+  <g opacity=".75">
+    <path d="M40 180h330v10H40zM40 210h250v4H40z" fill="#7f97a8"/>
+    <rect x="60" y="260" width="330" height="90" rx="6" fill="#071018" stroke="#5eead4" stroke-opacity=".5"/>
+    <path d="M80 306h290" stroke="url(#glow)" stroke-width="4"/>
+  </g>
+  <g>
+    <path d="M115 0v260" stroke="#22323e" stroke-width="8"/>
+    <path d="M300 0v220" stroke="#22323e" stroke-width="6"/>
+    <rect x="95" y="255" width="40" height="260" rx="18" fill="#e7fff9" opacity=".15"/>
+  </g>
+  <!-- right side rails -->
+  <g opacity=".5" stroke="#6f8798">
+    <path d="M980 380v330M1030 350v450M1080 320v480" stroke-width="4"/>
+    <path d="M900 470l200-40M900 520l240-46M900 600l300-60" stroke-width="2" opacity=".6"/>
+  </g>
+  <!-- reflections -->
+  <g filter="url(#blur)" opacity=".55">
+    <path d="M170 560h300v120H170z" fill="#5eead4" opacity=".22"/>
+    <path d="M760 520h200v90H760z" fill="#e9b872" opacity=".16"/>
+    <path d="M390 640h280v80H390z" fill="#7fb8ff" opacity=".12"/>
+  </g>
+  <path d="M0 640h1200" stroke="#7fb8ff" stroke-opacity=".08"/>
+  <rect width="1200" height="800" filter="url(#grain)" opacity=".55"/>
+  <rect width="1200" height="800" fill="none" stroke="#ffffff" stroke-opacity=".06" stroke-width="2"/>
+</svg>

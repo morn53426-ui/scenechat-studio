@@ -155,3 +155,8 @@ vite.config.ts.timestamp-*
 .nx/cache
 .nx/workspace-data
 .nx/migrate-runs
+
+# SceneChat Studio — artefacts locaux de test
+.shots/
+test-results/
+playwright-report/
